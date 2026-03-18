@@ -1,0 +1,110 @@
+index.html: 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DevSpark - Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tailwind & Flowbite -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.2.1/flowbite.min.css" rel="stylesheet"/>
+</head>
+
+<body class="bg-gradient-to-br from-slate-100 via-blue-50 to-indigo-100">
+
+<!-- Navbar -->
+<nav class="bg-indigo-700 shadow-lg">
+  <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4 text-white">
+
+    <!-- Logo -->
+    <div class="flex items-center gap-3">
+      <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" class="h-9">
+      <h1 class="font-bold text-2xl">DevSpark</h1>
+    </div>
+
+    <!-- Navigation Links -->
+    <div class="flex gap-8 font-medium">
+
+      <a href="index.html" class="hover:text-gray-200 transition">
+        🏠 Home
+      </a>
+
+      <a href="src/pages/about/about.html" class="hover:text-gray-200 transition">
+        ℹ️ About
+      </a>
+
+      <a href="src/pages/contact/contact.html" class="hover:text-gray-200 transition">
+        📩 Contact
+      </a>
+
+    </div>
+
+    <!-- Auth Buttons -->
+    <div class="flex gap-4">
+
+      <a href="src/pages/signin/signin.html"
+      class="bg-white text-indigo-700 px-4 py-2 rounded-lg font-semibold hover:bg-gray-100 transition">
+        Sign In
+      </a>
+
+      <a href="src/pages/signup/signup.html"
+      class="bg-yellow-400 text-indigo-800 px-4 py-2 rounded-lg font-semibold hover:bg-yellow-300 transition">
+        Sign Up
+      </a>
+
+    </div>
+
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="bg-gradient-to-r from-indigo-700 to-cyan-600 text-white py-24 text-center">
+  <h1 class="text-5xl font-bold">Welcome to DevSpark 🚀</h1>
+  <p class="mt-6 text-lg max-w-2xl mx-auto text-indigo-100">
+    Learn modern web development by building real-world UI projects using Tailwind CSS and JavaScript.
+  </p>
+  <div class="mt-8">
+    <a href="src/pages/signup/signup.html"
+       class="bg-yellow-400 text-indigo-700 px-6 py-3 rounded-lg font-semibold hover:bg-yellow-300 transition">
+      Get Started
+    </a>
+  </div>
+</section>
+
+<!-- Features -->
+<section class="max-w-6xl mx-auto mt-16 grid md:grid-cols-3 gap-8 p-6">
+  <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl text-center">
+    <h3 class="font-bold text-xl mb-2">Learn by Doing</h3>
+    <p class="text-gray-600">Practice with real UI components and projects.</p>
+  </div>
+
+  <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl text-center">
+    <h3 class="font-bold text-xl mb-2">Modern Tools</h3>
+    <p class="text-gray-600">Use Tailwind CSS, Flowbite, and JavaScript.</p>
+  </div>
+
+  <div class="bg-white p-6 rounded-xl shadow hover:shadow-xl text-center">
+    <h3 class="font-bold text-xl mb-2">Beginner Friendly</h3>
+    <p class="text-gray-600">Step-by-step guidance for students.</p>
+  </div>
+</section>
+
+<!-- Call to Action -->
+<section class="bg-indigo-700 text-white mt-16 py-16 text-center">
+  <h2 class="text-3xl font-bold mb-4">Start Your Journey Today</h2>
+  <p class="text-indigo-200 mb-6">Join thousands of students learning web development.</p>
+  <a href="src/pages/signup/signup.html"
+     class="bg-white text-indigo-700 px-6 py-3 rounded-lg font-semibold hover:bg-gray-200 transition">
+    Create Account
+  </a>
+</section>
+
+<!-- Footer -->
+<footer class="bg-gray-900 text-gray-300 text-center p-6 mt-12">
+  <p>© 2026 DevSpark. All Rights Reserved.</p>
+  <p class="text-sm mt-1">Built using Tailwind CSS & Flowbite</p>
+</footer>
+
+</body>
+</html>

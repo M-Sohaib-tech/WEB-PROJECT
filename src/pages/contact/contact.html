@@ -1,0 +1,193 @@
+contact.html : <!DOCTYPE html>
+<html>
+<head>
+<title>Contact - DevSpark</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.2.1/flowbite.min.css" rel="stylesheet"/>
+
+</head>
+
+<body class="bg-gradient-to-br from-slate-100 via-blue-50 to-indigo-100">
+
+<!-- Navbar -->
+<nav class="bg-indigo-700 shadow-lg">
+  <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4 text-white">
+
+    <!-- Logo -->
+    <div class="flex items-center gap-3">
+      <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" class="h-9">
+      <h1 class="font-bold text-2xl">DevSpark</h1>
+    </div>
+
+    <!-- Navigation Links -->
+    <div class="flex gap-8 font-medium">
+      <a href="../../../index.html" class="hover:text-gray-200 transition">🏠 Home</a>
+      <a href="../about/about.html" class="hover:text-gray-200 transition">ℹ️ About</a>
+      <a href="../contact/contact.html" class="hover:text-gray-200 transition">📩 Contact</a>
+    </div>
+
+    <!-- Auth Buttons -->
+    <div class="flex gap-4">
+      <a href="../signin/signin.html" class="bg-white text-indigo-700 px-4 py-2 rounded-lg font-semibold hover:bg-gray-100 transition">Sign In</a>
+      <a href="../signup/signup.html" class="bg-yellow-400 text-indigo-800 px-4 py-2 rounded-lg font-semibold hover:bg-yellow-300 transition">Sign Up</a>
+    </div>
+
+  </div>
+</nav>
+
+<!-- Page Header -->
+<section class="text-center py-16 bg-gradient-to-r from-indigo-700 to-cyan-600 text-white">
+  <h1 class="text-4xl font-bold">Contact DevSpark</h1>
+  <p class="mt-3 text-indigo-100">Questions? Feedback? Our team is ready to help.</p>
+</section>
+
+<!-- Contact Section -->
+<section class="max-w-6xl mx-auto mt-12 grid md:grid-cols-2 gap-10 p-6">
+
+  <!-- Contact Info -->
+  <div class="space-y-6">
+
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg">
+      <h3 class="font-bold text-lg mb-1">📍 Address</h3>
+      <p class="text-gray-600">Karachi, Pakistan</p>
+      <span class="bg-blue-100 text-blue-700 text-xs px-2 py-1 rounded">Head Office</span>
+    </div>
+
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg">
+      <h3 class="font-bold text-lg mb-1">📧 Email</h3>
+      <p class="text-gray-600">support@devspark.com</p>
+    </div>
+
+    <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg">
+      <h3 class="font-bold text-lg mb-1">📞 Phone</h3>
+      <p class="text-gray-600">+92 321 6767327</p>
+    </div>
+
+  </div>
+
+  <!-- Contact Form -->
+  <div class="bg-white p-8 rounded-xl shadow-lg">
+
+    <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="space-y-5">
+
+      <div>
+        <label class="block mb-1 font-medium text-gray-700">Full Name</label>
+        <input type="text" id="name" name="name" required minlength="3"
+        class="w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
+      </div>
+
+      <div>
+        <label class="block mb-1 font-medium text-gray-700">Email Address</label>
+        <input type="email" id="email" name="email" required
+        class="w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500">
+      </div>
+
+      <div>
+        <label class="block mb-1 font-medium text-gray-700">Subject</label>
+        <input type="text" id="subject" name="subject" required
+        class="w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-indigo-500">
+      </div>
+
+      <div>
+        <label class="block mb-1 font-medium text-gray-700">Your Message</label>
+        <textarea id="message" name="message" rows="5" required minlength="10"
+        class="w-full border border-gray-300 rounded-lg p-3 focus:ring-2 focus:ring-indigo-500"></textarea>
+      </div>
+
+      <button type="submit"
+      class="bg-indigo-700 text-white px-6 py-3 rounded-lg hover:bg-indigo-800 transition w-full font-semibold">
+      Send Message
+      </button>
+
+    </form>
+
+    <!-- Response Message -->
+    <div id="responseMessage" class="mt-4 text-green-600 font-medium"></div>
+
+  </div>
+
+</section>
+
+<!-- Alert Component -->
+<div class="max-w-5xl mx-auto mt-6 px-6">
+  <div class="flex items-center p-4 mb-4 text-blue-800 rounded-lg bg-blue-50">
+    <span class="text-sm font-medium">Our team usually replies within 24 hours.</span>
+  </div>
+</div>
+
+<!-- FAQ Accordion -->
+<section class="max-w-4xl mx-auto mt-12 p-6 bg-white rounded-xl shadow">
+  <h2 class="text-2xl font-bold mb-6 text-center">Quick Questions</h2>
+
+  <div id="accordion-collapse" data-accordion="collapse">
+
+    <h2>
+      <button type="button" class="flex items-center justify-between w-full p-5 border border-gray-200" data-accordion-target="#faq1">
+        <span>How long does support take?</span>
+      </button>
+    </h2>
+    <div id="faq1" class="hidden p-5 border border-gray-200">
+      <p class="text-gray-600">Usually within 24 hours.</p>
+    </div>
+
+    <h2>
+      <button type="button" class="flex items-center justify-between w-full p-5 border border-gray-200" data-accordion-target="#faq2">
+        <span>Is DevSpark free?</span>
+      </button>
+    </h2>
+    <div id="faq2" class="hidden p-5 border border-gray-200">
+      <p class="text-gray-600">Yes, it is free for students learning web development.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Help Card + Tooltip -->
+<section class="max-w-5xl mx-auto mt-12 p-6">
+  <div class="bg-white rounded-xl shadow p-6 text-center">
+    <h3 class="text-xl font-bold mb-3">Need Immediate Help?</h3>
+    <p class="text-gray-600 mb-4">You can contact our support team directly for urgent queries.</p>
+    <button data-tooltip-target="tooltip-chat" class="bg-indigo-700 text-white px-5 py-2 rounded-lg hover:bg-indigo-800">Live Chat</button>
+    <div id="tooltip-chat" role="tooltip"
+      class="absolute z-10 invisible inline-block px-3 py-2 text-sm font-medium text-white bg-gray-900 rounded-lg shadow-sm opacity-0 tooltip">
+      Coming Soon
+    </div>
+  </div>
+</section>
+
+<!-- Modal Trigger -->
+<div class="text-center mt-10">
+  <button data-modal-target="info-modal" data-modal-toggle="info-modal" class="bg-cyan-600 text-white px-6 py-2 rounded-lg hover:bg-cyan-700">
+    Contact Hours
+  </button>
+</div>
+
+<!-- Modal -->
+<div id="info-modal" tabindex="-1" class="hidden fixed top-0 left-0 right-0 z-50 justify-center items-center w-full h-full">
+  <div class="relative p-4 w-full max-w-md">
+    <div class="bg-white rounded-lg shadow p-6">
+      <h3 class="text-lg font-bold mb-2">Support Hours</h3>
+      <p class="text-gray-600">
+        Monday - Friday<br>
+        9:00 AM – 6:00 PM
+      </p>
+      <button data-modal-hide="info-modal" class="mt-4 bg-indigo-700 text-white px-4 py-2 rounded">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-gray-900 text-gray-300 text-center p-6 mt-12">
+  <p>© 2026 DevSpark. All Rights Reserved.</p>
+  <p class="text-sm mt-1">Built with Tailwind CSS & Flowbite</p>
+</footer>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.2.1/flowbite.min.js"></script>
+<script src="contact.js"></script> <!-- Link to your updated JS -->
+
+</body>
+</html>
